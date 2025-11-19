@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="280" viewBox="-10 -10 140 120">
+  <polyline points="0,0 {ax},0 0,{by} 0,0" fill="none" stroke="black" stroke-width="2"/>
+  <polyline points="0,0 10,0 10,10 0,10" fill="none" stroke="black" stroke-width="2"/>
+  <text x="{ax_mid}" y="-3" font-size="9" text-anchor="middle">{label_a}</text>
+  <text x="-3" y="{by_mid}" font-size="9" text-anchor="end">{label_b}</text>
+  <text x="{ax_label}" y="{by_label}" font-size="9">{label_c}</text>
+</svg>

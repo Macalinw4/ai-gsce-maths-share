@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="280" viewBox="-10 -10 140 120">
+  <polyline points="0,0 55.00,0 0,60.00 0,0" fill="none" stroke="black" stroke-width="2"/>
+  <polyline points="0,0 10,0 10,10 0,10" fill="none" stroke="black" stroke-width="2"/>
+  <text x="27.50" y="-3" font-size="9" text-anchor="middle">11 cm</text>
+  <text x="-3" y="30.00" font-size="9" text-anchor="end">12 cm</text>
+  <text x="30.25" y="21.00" font-size="9">c = 16.3 cm</text>
+</svg>

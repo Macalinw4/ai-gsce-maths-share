@@ -1,0 +1,5 @@
+board,tier,paper_label,topic_key,difficulty,prompt,answer_exact,answer_decimal,marks,source
+AQA,H,P1 Non-Calc,fractions,2,"Simplify 6/9.",2/3,,1,"AQA 2024 P1 Qx"
+AQA,H,P1 Non-Calc,decimals,2,"Work out 6.3 × 2.4.",,15.12,3,"AQA 2024 P1 Qy"
+Edexcel,H,P1 Non-Calc,algebra,3,"Solve 3x + 5 = 20.",5,,2,"Edexcel 2023 Nov P1 Qz"
+OCR,F,P1 Non-Calc,ratio,1,"Write the ratio 6:9 in simplest form.",2/3,,1,"OCR 2023 Nov P1 Qa"

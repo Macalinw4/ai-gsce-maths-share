@@ -1,0 +1,17 @@
+# virtual environment
+.venv/
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data that shouldn't be committed
+data/papers/**/*.pdf
+data/**/*.zip
+data/**/*.docx
+
+# Local editor files
+.vscode/
+.idea/

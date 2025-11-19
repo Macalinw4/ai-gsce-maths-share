@@ -1,0 +1,77 @@
+Name: Malik’s Maths
+Goal: AI-driven GCSE Maths SaaS that generates exam-style papers and adapts to student weaknesses.
+
+Tech stack:
+	• Backend → FastAPI (Python)
+	• Frontend → React (Vite or Next.js)
+	• AI generation → GPT-based question engine trained with AQA/OCR/Edexcel past papers
+	• Database → SQLite for attempts + progress tracking
+	• Payments → Stripe or Lemon Squeezy
+
+⸻
+
+Core Features
+	1. Exam board–specific paper generation (AQA, OCR, Edexcel).
+	2. AI-generated, unlimited practice papers.
+	3. Adaptive learning:
+		• AI tracks weaknesses → adjusts difficulty and topic focus.
+		• Personalised revision path per student.
+	4. Progress dashboard for parents/tutors.
+	5. Bilingual mode (English + optional second language).
+	6. AI tutor interactions — student can ask follow-up questions.
+	7. Clean responsive UI for web + mobile.
+
+⸻
+
+Monetisation Plan
+	• Student subscriptions: £5–£9.99/month.
+	• Free tier: 2 papers/day.
+	• Paid tier: unlimited papers, worked solutions, progress insights.
+	• Planned launch target: December 2025 MVP.
+
+⸻
+
+Technical Setup
+	• backend/main.py → FastAPI app with endpoints:
+		- /paper/generate (PDF)
+		- /attempts, /attempts/{id}/work-json
+		- /students/{id}, /students/{id}/attempts
+		- /topics/... for question types
+	• frontend/lib/api.js → axios instance targeting NEXT_PUBLIC_API_URL
+	• .env.local → NEXT_PUBLIC_API_URL=http://127.0.0.1:8012
+	• React UI (Generate Paper, Download PDF, Progress tabs)
+Key Files
+	• Backend: main.py, models.py, routes/attempts.py, routes/students.py
+	• Frontend:
+		• components/ExamForm.jsx (form to generate papers)
+		• components/PracticePane.jsx (interactive question display)
+		• lib/api.js (axios setup)
+	• Data: AQA.zip, EDEXCEL.zip, OCR.zip → for AI memory/training
+
+⸻
+
+Roadmap
+
+Phase 1 (MVP)
+	• ✅ Backend + question generation
+	• ✅ Frontend UI + API integration
+	• ⬜ AI tracking of weaknesses
+	• ⬜ Stripe subscription integration
+	• ⬜ Deploy backend (Railway/Render) + frontend (Vercel)
+
+Phase 2
+	• Adaptive paper difficulty
+	• Tutor chat interface
+	• PDF export polish
+	• Parent dashboard
+	• Full multilingual support
+
+⸻
+
+Personalisation flow 
+
+
+Student → Generates paper → Completes questions
+→ AI marks answers → Logs weaknesses
+→ Adjusts difficulty + topic mix for next paper
+→ Parent dashboard updates progress

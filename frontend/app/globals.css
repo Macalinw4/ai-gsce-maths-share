@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* your styles can stay below */
+body { 
+  /* optional: lightweight base tweak */
+  min-height: 100vh;
+}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-white text-gray-900 min-h-screen;
+}
